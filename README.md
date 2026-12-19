@@ -1,27 +1,27 @@
-# 🚌 PakRus Travels — Travel Agency Management System
+# PakRus Travels 
 
 A console-based **C++ Travel Agency Management System** that allows admins to manage customers, book hotels, hire cabs for them, and generate billing receipts.
 
 ---
 
-## 📋 Features
+##  Features
 
-- 🔐 **Admin Login** — Secure access with username & password verification
-- 👤 **Customer Management** — Add new customers and view existing records
-- 🚕 **Cab Booking** — Choose between Standard (Rs.25/km) and Luxury (Rs.35/km) cabs
-- 🏨 **Hotel Booking** — Book packages at partner hotels
-- 🧾 **Receipt Generation** — Auto-generate and display billing receipts
+-  **Admin Login** — Secure access with username & password verification
+-  **Customer Management** — Add new customers and view existing records
+-  **Cab Booking** — Choose between Standard (Rs.25/km) and Luxury (Rs.35/km) cabs
+-  **Hotel Booking** — Book packages at partner hotels
+-  **Receipt Generation** — Auto-generate and display billing receipts
 
 ---
 
-## 🛠️ Built With
+##  Built With
 
 - **Language:** C++
 - **Concepts Used:** OOP (Classes, Inheritance, Static Members), File Handling (`fstream`), Console I/O
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### Prerequisites
 - Windows OS (uses `windows.h` for `Sleep()` and `system("cls")`)
@@ -40,7 +40,7 @@ project_final.exe
 
 ---
 
-## 🔑 Default Admin Credentials
+##  Default Admin Credentials
 
 | Username | Password |
 |----------|----------|
@@ -51,7 +51,7 @@ project_final.exe
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 PakRus-Travels/
@@ -63,7 +63,7 @@ PakRus-Travels/
 
 ---
 
-## 📌 Notes
+##  Notes
 
 - Customer data is saved in `old-customers.txt` automatically after each entry in the system.
 - Receipts are saved to the file `receipt.txt` .
@@ -71,7 +71,7 @@ PakRus-Travels/
 
 ---
 
-## 👨‍💻 Authors
+##  Authors
 
 - Hazam
 <br>
